@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Quiz do Reino Animal</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+
+          <div class="container">
+              <header>
+                    <h1>Quiz do Reino Animal</h1>
+                          <p>Teste seus conhecimentos sobre a fauna mundial.</p>
+                              </header>
+
+                                  <main class="card">
+                                        <!-- Tela Inicial -->
+                                              <div id="start-screen" class="screen active">
+                                                      <h2>Pronto para o desafio?</h2>
+                                                              <p class="intro-text">
+                                                                        Responda a 10 perguntas sobre curiosidades, habitats e características dos animais.
+                                                                                </p>
+                                                                                        <button id="start-btn" class="btn-primary">Iniciar Quiz</button>
+                                                                                              </div>
+
+                                                                                                    <!-- Tela do Quiz -->
+                                                                                                          <div id="quiz-screen" class="screen">
+                                                                                                                  <div class="quiz-header">
+                                                                                                                            <span id="question-counter">Pergunta 1 de 10</span>
+                                                                                                                                      <span id="score-display">Pontuação: 0</span>
+                                                                                                                                              </div>
+
+                                                                                                                                                      <h2 id="question-text">Carregando pergunta...</h2>
+
+                                                                                                                                                              <div id="options-container" class="options-list"></div>
+
+                                                                                                                                                                      <div id="feedback-box" class="feedback"></div>
+
+                                                                                                                                                                              <div class="actions">
+                                                                                                                                                                                        <button id="next-btn" class="btn-primary hidden">Próxima Pergunta</button>
+                                                                                                                                                                                                </div>
+                                                                                                                                                                                                      </div>
+
+                                                                                                                                                                                                            <!-- Tela de Resultado Final -->
+                                                                                                                                                                                                                  <div id="result-screen" class="screen">
+                                                                                                                                                                                                                          <h2>Quiz Finalizado!</h2>
+                                                                                                                                                                                                                                  <div class="result-summary">
+                                                                                                                                                                                                                                            <p id="final-score">Você acertou 0 de 10 perguntas.</p>
+                                                                                                                                                                                                                                                      <p id="final-message" class="result-tag"></p>
+                                                                                                                                                                                                                                                              </div>
+                                                                                                                                                                                                                                                                      <button id="restart-btn" class="btn-primary">Jogar Novamente</button>
+                                                                                                                                                                                                                                                                            </div>
+                                                                                                                                                                                                                                                                                </main>
+
+                                                                                                                                                                                                                                                                                    <footer>
+                                                                                                                                                                                                                                                                                          <p>Desenvolvido com HTML, CSS e JavaScript puro.</p>
+                                                                                                                                                                                                                                                                                              </footer>
+                                                                                                                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                                                                                                                  <script src="script.js"></script>
+                                                                                                                                                                                                                                                                                                  </body>
+                                                                                                                                                                                                                                                                                                  </html>
